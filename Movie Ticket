@@ -1,0 +1,288 @@
+import random
+print("HELLO USER")
+print("Welcome to Pycinema")
+print("Select the genre of the movie you want to see:")
+print("Drama")
+print("Comedy")
+print("Horror")
+print("Sci-fi")
+print("Western")
+print("Romance")
+print("Thriller")
+print("Apocalypse")
+print("Sports")
+res=input("Enter the genre:")
+response=res.lower()
+if response=='drama':
+   print("Following movies are available in drama genre:")
+   dramamovies = [
+       "The Shawshank Redemption",
+       "Forrest Gump",
+       "The Godfather",
+       "Fight Club",
+       "The Pursuit of Happyness",
+       "Schindler's List",
+       "A Beautiful Mind",
+       "Interstellar",
+       "The Green Mile",
+       "Joker"
+   ]
+   drama_movie_prices={}
+   for movie in dramamovies:
+       price = random.randint(100, 500)
+       drama_movie_prices[movie.lower()]=price
+       print(movie + " - ₹" + str(price)+" per ticket")
+   dramachoice=input("Enter the name of movie you want to watch:").lower()
+   tickets=int(input("Enter number of tickets:"))
+   if dramachoice.lower() in drama_movie_prices:
+       total=drama_movie_prices[dramachoice]*tickets
+       print("Total price: ₹", total)
+   else:
+       print("Movie not found")
+elif response=='comedy':
+    print("Following movies are available in comedy genre:")
+    comedymovies = [
+        "The Mask",
+        "Home Alone",
+        "Superbad",
+        "The Hangover",
+        "Mr. Bean",
+        "Dumb and Dumber",
+        "Rush Hour",
+        "Johnny English",
+        "21 Jump Street",
+        "We're the Millers"
+    ]
+
+    comedy_movie_prices = {}
+
+    for movie in comedymovies:
+        price = random.randint(100, 500)
+        comedy_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in comedy_movie_prices:
+        total = comedy_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")
+elif response=='horror':
+    print("Following movies are available in horror genre:")
+    horrormovies = [
+        "The Conjuring",
+        "Insidious",
+        "The Nun",
+        "It",
+        "Annabelle",
+        "The Ring",
+        "Hereditary",
+        "A Quiet Place",
+        "Sinister",
+        "The Exorcist"
+    ]
+
+    horror_movie_prices = {}
+
+    for movie in horrormovies:
+        price = random.randint(100, 500)
+        horror_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in horror_movie_prices:
+        total = horror_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")
+elif response=='sci-fi':
+    print("Following movies are available in sci-fi genre:")
+    scifimovies = [
+        "Interstellar",
+        "Inception",
+        "The Matrix",
+        "Avatar",
+        "Gravity",
+        "Tenet",
+        "Blade Runner 2049",
+        "Arrival",
+        "The Martian",
+        "Edge of Tomorrow"
+    ]
+
+    scifi_movie_prices = {}
+
+    for movie in scifimovies:
+        price = random.randint(100, 500)
+        scifi_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in scifi_movie_prices:
+        total = scifi_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")
+elif response=='western':
+    print("Following movies are available in western genre:")
+    westernmovies = [
+        "Django Unchained",
+        "The Good the Bad and the Ugly",
+        "Once Upon a Time in the West",
+        "True Grit",
+        "The Hateful Eight",
+        "Unforgiven",
+        "3:10 to Yuma",
+        "Tombstone",
+        "The Magnificent Seven",
+        "No Country for Old Men"
+    ]
+
+    western_movie_prices = {}
+
+    for movie in westernmovies:
+        price = random.randint(100, 500)
+        western_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in western_movie_prices:
+        total = western_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")
+elif response=='romance':
+    print("Following movies are available in romance genre:")
+    romancemovies = [
+        "Titanic",
+        "The Notebook",
+        "La La Land",
+        "Pride and Prejudice",
+        "Before Sunrise",
+        "Me Before You",
+        "Notting Hill",
+        "Dear John",
+        "The Fault in Our Stars",
+        "Pretty Woman"
+    ]
+
+    romance_movie_prices = {}
+
+    for movie in romancemovies:
+        price = random.randint(100, 500)
+        romance_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in romance_movie_prices:
+        total = romance_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")
+elif response=='thriller':
+    print("Following movies are available in thriller genre:")
+    thrillermovies = [
+        "Se7en",
+        "Gone Girl",
+        "Shutter Island",
+        "The Silence of the Lambs",
+        "Prisoners",
+        "Zodiac",
+        "The Girl with the Dragon Tattoo",
+        "Nightcrawler",
+        "Parasite",
+        "Black Swan"
+    ]
+
+    thriller_movie_prices = {}
+
+    for movie in thrillermovies:
+        price = random.randint(100, 500)
+        thriller_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in thriller_movie_prices:
+        total = thriller_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")
+elif response=='apocalypse':
+    print("Following movies are available in apocalypse genre:")
+    apocmovies = [
+        "Mad Max Fury Road",
+        "I Am Legend",
+        "World War Z",
+        "2012",
+        "The Road",
+        "Snowpiercer",
+        "A Quiet Place",
+        "Train to Busan",
+        "The Book of Eli",
+        "Bird Box"
+    ]
+
+    apoc_movie_prices = {}
+
+    for movie in apocmovies:
+        price = random.randint(100, 500)
+        apoc_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in apoc_movie_prices:
+        total = apoc_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")
+elif response=='sports':
+    print("Following movies are available in sports genre:")
+    sportsmovies = [
+        "Dangal",
+        "MS Dhoni The Untold Story",
+        "Lagaan",
+        "Chak De India",
+        "Rocky",
+        "Creed",
+        "Rush",
+        "Moneyball",
+        "Ford v Ferrari",
+        "Goal"
+    ]
+
+    sports_movie_prices = {}
+
+    for movie in sportsmovies:
+        price = random.randint(100, 500)
+        sports_movie_prices[movie.lower()] = price
+        print(movie + " - ₹" + str(price) + " per ticket")
+
+    choice = input("Enter the name of movie you want to watch: ").lower()
+    tickets = int(input("Enter number of tickets: "))
+
+    if choice in sports_movie_prices:
+        total = sports_movie_prices[choice] * tickets
+        print("Total price: ₹", total)
+    else:
+        print("Movie not found")        
+else:
+     print("Invalid Genre entered")
+cardnumber=int(input("Please enter your card number:"))
+cvv=int(input("Please enter your cvv number:"))
+if cardnumber==00000000 and cvv==123:
+   print("Payment successfull")
+   print("Thanks for booking with Pycinema")
